@@ -1,0 +1,9 @@
+127.0.0.1 - - [01/May/2026 15:19:32] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:19:32] "GET /dashboard.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:19:32] "GET /restaurant.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:21:43] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:21:43] "GET /auth.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:21:43] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:21:44] "GET /signup.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:21:51] "GET /dashboard.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 15:21:51] "GET /dashboard.js HTTP/1.1" 200 -

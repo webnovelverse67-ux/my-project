@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodDelivery - Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .restaurant-header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding: 40px;
+      background: var(--primary-color);
+      color: white;
+      border-radius: var(--radius);
+    }
+    .restaurant-header h1 {
+      margin-bottom: 10px;
+      font-size: 2.5em;
+    }
+    .back-btn {
+      margin-top: 20px;
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid white;
+      padding: 8px 15px;
+      border-radius: var(--radius);
+      transition: background 0.3s, color 0.3s;
+    }
+    .back-btn:hover {
+      background: white;
+      color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">FoodDelivery</div>
+    <div class="nav-links">
+      <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <div class="restaurant-header">
+      <h1 id="restaurant-name">Loading...</h1>
+      <p id="restaurant-desc"></p>
+      <div style="margin-top:10px;">Rating: <span id="restaurant-rating"></span>⭐</div>
+      <a href="dashboard.html" class="back-btn">← Back to all foods</a>
+    </div>
+
+    <h2 class="section-title">Menu</h2>
+    <div id="foods-grid" class="grid">
+      <!-- Food cards will be injected here dynamically -->
+    </div>
+  </main>
+
+  <!-- Shopping Cart Sidebar -->
+  <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="close-cart-btn">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Cart items injected here -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cart-total-price">$0.00</span>
+      </div>
+      <button class="btn primary-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="restaurant.js"></script>
+</body>
+</html>

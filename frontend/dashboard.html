@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodDelivery - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">FoodDelivery</div>
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Search for food...">
+    </div>
+    <div class="nav-links">
+      <button id="dice-btn" title="Try Something New!">🎲</button>
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+      <button id="logout-btn">Logout</button>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <h2 class="section-title">Popular Foods</h2>
+    <div id="foods-grid" class="grid">
+      <!-- Food cards will be injected here dynamically -->
+    </div>
+  </main>
+
+  <!-- Shopping Cart Sidebar -->
+  <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="close-cart-btn">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Cart items injected here -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cart-total-price">$0.00</span>
+      </div>
+      <button class="btn primary-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
